@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker --version)",
+      "Bash(docker compose *)",
+      "Bash(docker run *)",
+      "Bash(make build *)",
+      "Bash(make up *)",
+      "Bash(make down *)",
+      "Bash(docker exec *)",
+      "Bash(python3 -c \"import sys,json; [print\\(c['Name'], c['State'], c['Health']\\) for c in json.load\\(sys.stdin\\)]\")",
+      "Bash(docker stop *)",
+      "Bash(docker rm *)",
+      "Bash(make demo-clean *)",
+      "Bash(make test-e2e *)",
+      "Bash(make test-mongo *)"
+    ]
+  }
+}
